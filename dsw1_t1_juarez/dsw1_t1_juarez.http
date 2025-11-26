@@ -1,0 +1,6 @@
+@dsw1_t1_juarez_HostAddress = http://localhost:5179
+
+GET {{dsw1_t1_juarez_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
